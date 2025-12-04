@@ -1,0 +1,29 @@
+.section-card
+{
+    background-color: #1d1d1d;
+    margin-bottom: 1em;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+
+}
+.section-card div
+{
+    
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items:center;
+}
+.section-card img
+{
+    width: 90%;
+    height: auto;
+}
+.section-card p{
+    color: snow;
+    font-weight: 900;
+    margin: 1em;
+    text-align: center;
+}

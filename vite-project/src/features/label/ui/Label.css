@@ -1,0 +1,23 @@
+.site-label {
+    display: inline-flex;
+    position: relative;
+    align-items: center;
+    flex-direction: row;
+}
+
+.site-label svg {
+    position: absolute;
+    left: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    top: 0;
+}
+
+.site-label p {
+    text-align: center;
+    font-size: 1em;
+    color: #1d1d1d;
+    position: relative;
+    margin:5px 10px;
+}
